@@ -1,0 +1,18 @@
+datasetNo,indexOfdf,Id,ColumnName,Orignal,Modified,ErrorType,Fixing
+Dataset1,ALL,ALL,ClothID,ALL,ALL,Irregularities - Data type error,"Converting columns ""ClothID"", ""Customer Rating"" and ""Positive Review Count"" to Interger and rounding off values to nearest integer"
+Dataset1,1471,864,Customer Rating,5.25,5,Irregularity,Rounding off
+Dataset1,6135,1036,Customer Rating,5.25,5,Irregularity,Rounding off
+Dataset1,6037,1086,Customer Rating,4.25,4,Irregularity,Rounding off
+Dataset1,892,1081,Positive Review Count,0.5,1,Irregularity,Rounding off
+Dataset1,1746,1072,Positive Review Count,0.5,1,Irregularity,Rounding off
+Dataset1,4675,835,Positive Review Count,0.5,1,Irregularity,Rounding off
+Dataset1,2826,829,Positive Review Count,14.5,15,Irregularity,Rounding off
+Dataset1,787,881,Categoty,kints,knits,Misspelling/Typo,"Change ""kints"" to ""knits"""
+Dataset1,791,1026,Categoty,jenas,jeans,Misspelling/Typo,"Change ""jenas"" to ""jeans"""
+Dataset1,4705,820,Categoty,blouess,blouses,Misspelling/Typo,"Change ""blouess"" to ""blouses"""
+Dataset1,4880,673,Categoty,lonuge,lounge,Misspelling/Typo,"Change ""lonuge"" to ""lounge"""
+Dataset1,6360,877,Categoty,kntis,knits,Misspelling/Typo,"Change ""kntis"" to ""knits"""
+Dataset1,36,334,Selection,Initmates,Intimates,Misspelling/Typo,"Change ""Initmates"" to ""Intimates"""
+Dataset1,479,860,Cost,-1.00,76.98,Irregularities - Abnormal data values,"Change -1.00 to ""76.98"", where the replaced value is the mean cost"
+Dataset1,1368,365,Age,6,41,outliers/Irregularities - Abnormal data values,"Change 6 to 41, where the replaced value is the median age"
+Dataset1,1531,57,Online Time,705.45,,Outliers,"The boxplot below clearly shows values that extend beyond the top edge, such as 702.92 and 705.45. Since these outliers are minimal and do not significantly impact the overall outcome, they can be disregarded"
